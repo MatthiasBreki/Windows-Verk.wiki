@@ -7,6 +7,8 @@
 > What is the current BIOS version available for the motherboard?: 3.9
 > What features, if any, have been added to the new BIOS version?: Support PSC B-die DDR3 Memory
 > What changes, if any, have been made to the new BIOS version to fix problems? Improved AMD Graphic card compatibility. improved memory compatibility. Fixed Realtek lan still can work after disable "Onboard LAN Controller" in BIOS. Updated VBIOS and GOP Driver. Hide item "IGD Multi-Monitor" when "Initiate Graphic Adapter" set to IGD.
+> What are the instructions to update the new BIOS version? either - Use MFlash to update "BIOS + ME" or
+- Use MSI LiveUpdate
 
 
 
