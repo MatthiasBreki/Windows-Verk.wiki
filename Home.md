@@ -47,3 +47,13 @@ after the volume was converted to NTFS?: quota, security
 after the volume was converted to NTFS?: security
 
 > Why is there an additional Security tab in the properties window of documents stored on an NTFS volume?: because people use NTFS to be more secure
+
+> List some of the icons that are on the Desktop.: recycle bin, Google Chrome ,Cisco packet tracer
+
+> What type of information is available on the Desktop and Taskbar?: time, internet connectivity, keyboard layout, audio
+
+> Name a few applications listed in the Start Menu: microsoft office programs, Microsoft store, solitaire, Microsoft Edge, photos
+
+> What are some of the available options? : unpin from start, resize, more, uninstall.
+
+> 
