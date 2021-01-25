@@ -20,7 +20,7 @@
 
 > What are the instructions to update the new BIOS version? either - Use MFlash to update "BIOS + ME" or - Use MSI LiveUpdate 
 
-> What is the default installation location for Packet Tracer?: (c:)disk
+> 10.2.1.8 Lab What is the default installation location for Packet Tracer?: (c:)disk
 
 > Why does Microsoft recommend using Uninstall or change a program to remove an installed application?: it could leave multiple files if you do not use add or remove programs
 
