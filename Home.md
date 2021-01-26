@@ -56,4 +56,17 @@ after the volume was converted to NTFS?: security
 
 > What are some of the available options? : unpin from start, resize, more, uninstall.
 
-> 
+> What are the available options in the Taskbar settings?: lock taskbar, automatically hide the taskbar in desktop mode, use small taskbar buttons, use peek to preview the desktop button at the end of taskbar,
+
+> What are the available options in the Task View settings?: history of programs, create new desktop
+
+> What happened?: i was sent to the desktop that had that program open
+
+> List some examples of system information below.: LAN, audio , Keyboard, time, microsoft account problen notification.
+
+>What are the behavior options for the icons?: small medium large, auto arrange icons, align icons to grid, show desktop icons
+
+> Click Turn system icons on or off. List the system icons that can be enabled.: recycle bin, Google Chrome, flashpoint shortcut, cisco packet tracer
+
+> What can you do in the Notification & actions Settings window?: select which app can send you notifications turning notifications off
+
