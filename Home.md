@@ -48,7 +48,7 @@ after the volume was converted to NTFS?: security
 
 > Why is there an additional Security tab in the properties window of documents stored on an NTFS volume?: because people use NTFS to be more secure
 
-> List some of the icons that are on the Desktop.: recycle bin, Google Chrome ,Cisco packet tracer
+>11.1.2.10 List some of the icons that are on the Desktop.: recycle bin, Google Chrome ,Cisco packet tracer
 
 > What type of information is available on the Desktop and Taskbar?: time, internet connectivity, keyboard layout, audio
 
