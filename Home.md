@@ -70,5 +70,56 @@ after the volume was converted to NTFS?: security
 
 > What can you do in the Notification & actions Settings window?: select which app can send you notifications turning notifications off
 
-> 
+> 11.1.3.4 What happened?: it closed the app just like i expected
+
+> What options are available?: expand, end task, provide feedback, resource values.
+
+> What statuses are listed?: some of the statuses listed are AarSvc, ALG, BITS, DPS
+
+> What are the available actions that can be taken?: start, stop, restart, open services, search online, go to detail
+
+> What is the current utilization of the CPU?: 5%
+
+> How many streams of instructions (i.e. Threads) are currently running?: 2480
+
+> How many Apps, Background processes, and Windows processes (i.e Processes) are currently running?: 220
+
+> What is the total physical memory (MB)?: 16 GB
+
+> What is the available physical memory (MB)?: 15.4 GB
+
+> How much physical memory (MB) is being used by the computer?: 6.5 GB
+
+> What is the link speed? What type of Ethernet Adapter is in use on this computer?: there is not a ethernet adapter on my computer
+
+> What type of network connection (i.e Connection type) is in use?: WIFI
+
+> What is the IPv4 address of the PC?: 10.11.46.68
+
+> What effect does this have on the columns?: it is condensed into a smaller window
+
+> What affect does this have on the Memory column?: it has none because this feature does not seem to be available on my pc
+
+> How could this be useful?: no clue!
+
+> The listed processes are divided by categories. What categories are listed? [expand, switch to, end task, provide feedback, resource values][debug, create dump file][go to detail, open file location, search online, properties]
+
+> Right-click a username. What are the available options?: expand, disconnect, manage user accounts
+
+> What type of information can you get from this list?: see which app takes most resources for you to run
+
+> Right-click a process and list the available options below: end task, provide feedback, end processes tree, set priority, set affinity
+
+> Why is it important for an administrator to understand how to work within the Task Manager?: see where resources are going and the history of app usage.
+
+> 11.1.4.11 
+
+ 
+ 
+
+
+
+
+
+
 
