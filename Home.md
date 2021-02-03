@@ -120,7 +120,7 @@ after the volume was converted to NTFS?: security
 
 > What is the data value of the Background? 45 125 154
 
-> What is the data value of the background? !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!muna að klára
+> What is the data value of the background? 45 125 154
 
 > compare the new value in the registry to the value saved in BlueBKG.reg 232 17 35
 
