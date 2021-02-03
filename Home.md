@@ -114,6 +114,17 @@ after the volume was converted to NTFS?: security
 
 > 11.1.4.11 
 
+> What was the path you use to navigate to the event viewer? Management tools -> Computer Management (Local) -> System Tools -> Event Viewer
+> What is the background picture? Fjöll og Vatn
+> What is the data value of the Background? 45 125 154
+> What is the data value of the background? !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!muna að klára
+> compare the new value in the registry to the value saved in BlueBKG.reg 232 17 35
+> What is the data value of the background? 45 125 154
+> What is the color of the desktop? Red
+> What is the color of the desktop? Blue
+> Why would it be beneficial to add snaps-ins to the mmc that are for other computers on the network? Það einfaldar breytingu á tölvunni.
+> After restarting the computer, why was the desktop color changed? Því að þá fattaði tölvan að eitthvað breyttist í stillingonum
+
  
  
 
