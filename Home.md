@@ -112,7 +112,34 @@ after the volume was converted to NTFS?: security
 
 > Why is it important for an administrator to understand how to work within the Task Manager?: see where resources are going and the history of app usage.
 
-> 11.1.4.11 
+> 11.1.4.11 What is the file extension for the text document?: folder 2 moved into folder1
+
+> What is the file extension for the text document?: .txt
+
+> How would you do it?  right click and copy paster
+
+> What are the attributes associated with this file?: A
+
+> What is the complete path to Folder3? C:\Users\Notandi\folder1\folder2\folder3
+
+> In Windows 8.x and 10, which directories are listed under Folders?: 3d objects , desktop, documents, downloads, music, pictures, videos
+
+> What happened? Why would you want to do this?: it made a shortcut in quick access to find folders faster
+
+> What are folders listed in the Local Disk (C:)? intel, perflogs, program files, program files(x86), users, windows
+
+> Open the Users folder. List all the folders in the directory: Default, Matth, public
+
+> Were you able to open it? Explain.: yes because i am on that user
+
+> Were you able to open it? : no because other user doesn't exist
+
+> Open the Public folder. List all the folders in the directory.: public documents,, public download, public music, public pictures, public videos
+
+> Which folders or files listed under the Libraries heading?: documents, music, pictures, videos, camera roll
+
+> How would you remove the directory of Folder1 from the library without deleting Folder1 and its contents
+from the computer?: right click and delete folder1 from libary list
 
 > What was the path you use to navigate to the event viewer? Management tools -> Computer Management (Local) -> System Tools -> Event Viewer
 
