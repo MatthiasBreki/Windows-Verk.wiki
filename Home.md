@@ -141,26 +141,6 @@ after the volume was converted to NTFS?: security
 > How would you remove the directory of Folder1 from the library without deleting Folder1 and its contents
 from the computer?: right click and delete folder1 from libary list
 
-> What was the path you use to navigate to the event viewer? Management tools -> Computer Management (Local) -> System Tools -> Event Viewer
-
-> What is the background picture? Fjöll og Vatn
-
-> What is the data value of the Background? 45 125 154
-
-> What is the data value of the background? 45 125 154
-
-> compare the new value in the registry to the value saved in BlueBKG.reg 232 17 35
-
-> What is the data value of the background? 45 125 154
-
-> What is the color of the desktop? Red
-
-> What is the color of the desktop? Blue
-
-> Why would it be beneficial to add snaps-ins to the mmc that are for other computers on the network? Það einfaldar breytingu á tölvunni.
-
-> After restarting the computer, why was the desktop color changed? Því að þá fattaði tölvan að eitthvað breyttist í stillingonum
-
 > 11.2.1.5: In the Control Panel, click the View by: drop-down box.Question: What are the viewing options?: category, small large icons
 
 > Name a few of the Control Panel categories.: System and Security, Network and Internet, Hardware and Sound, Programs, User Accounts, Appearance and Personalization, Clock and Region, and Ease of Access.
@@ -217,7 +197,168 @@ from the computer?: right click and delete folder1 from libary list
 
 > In what type of situation would an IT administrator delete a user account and choose to keep the files of that user account instead of deleting them?: if someone is getting fired but the company still need the files he had on his computer
 
-> 11.2.5.8 What is the current size of the virtual memory (paging file)?: 
+> 11.2.5.8 What is the current size of the virtual memory (paging file)?:  2 GB
+
+> What Drive [Volume Label] contains the paging file?: C:
+
+> What is the recommended paging file size for all drives? 24 and 64
+
+> What Drive [Volume Label] contains the paging file?:I [ITE]
+
+> Why would you ever change the default virtual memory page file settings in Windows?: you may run out of free space and that would cause your machine trouble
+
+> 11.3.1.11 What is the status of the service?:the status is Running.
+
+> Look for Windows Defender Antivirus Network Inspection Service (Windows 10) or Windows Defender Service (Windows 8.1) or Window Defender (Windows 7). Record the Windows Defender status.: it is turned off
+
+> In the General tab, what is listed as the Source of the event? What is the severity level?:the source is Security Center.
+
+> In Notepad, click File > Print. Record a listed printer below. Note: You do not need to install a physical printer.: Microsoft XPS Document Writer is a print-to-file driver is installed by Windows.
+
+> What message did you receive? How would you fix this?: Before you can perform printer-related tasks such as page setup or printing a document, you need to install a printer.
+
+> When DHCP Client stops, what other services will also be stopped?:IP Helper, WinHTTP Web Proxy Auto-Discovery Service, Network List Service, and Network Location Awareness.
+
+> Why is it important to exercise care when managing services?: some applications may require services to be running and will fail if one is missing
+
+> What is the full path name to the example file name?: C:\PerfLogs\DataCollectionName\DataCollector01.csv
+
+> What does the column farthest to the right show?: Available memory in MBytes.
+
+> >11.3.2.7 What was the path you use to navigate to the event viewer? Management tools -> Computer Management (Local) -> System Tools -> Event Viewer
+
+> What is the background picture? Fjöll og Vatn
+
+> What is the data value of the Background? 45 125 154
+
+> What is the data value of the background? 45 125 154
+
+> compare the new value in the registry to the value saved in BlueBKG.reg 232 17 35
+
+> What is the data value of the background? 45 125 154
+
+> What is the color of the desktop? Red
+
+> What is the color of the desktop? Blue
+
+> Why would it be beneficial to add snaps-ins to the mmc that are for other computers on the network? Það einfaldar breytingu á tölvunni.
+
+> After restarting the computer, why was the desktop color changed? Því að þá fattaði tölvan að eitthvað breyttist í stillingonum
+
+
+> 11.3.2.8 Under the System Summary heading locate and list the following:
+> processor intel core i5-4430 3ghz
+> BIOS Version/Date: bios 4 version 3.9 msi
+> Total Physical Memory: 16 gigabyte
+> DMA channels and the device using the resources.: no device is using DMA
+> Adapter Description: nvidia geforce gt710
+> Adapter RAM:1024 MB
+
+> Under the Software Environment heading, where would you find the applications that automatically load when the computer boots?: Startup Programs
+
+> What are the startup options? Normal startup, Diagnostic startup, or Selective startup.
+
+> Can you enable and disable services at this tab? yes
+
+> What can you do in this tab? Launch Windows built-in utilities.
+
+> What does this tool report?: Detailed information about the DirectX components and drivers installed on the system.
+
+> What information is listed on this page?: Device, Drivers, and DirectX Features
+
+> What information is listed on this page?: Device and Drivers
+
+> What information is listed on this page?: A list of input devices
+
+> What information is listed on these extra tabs?: only more sound channel's and display tabs
+
+> Why would it be beneficial to turn off a service in the system configuration?: if a service is taking to many resources or is unresponsive
+
+> When would you use the startup tab of the system configuration tool?: startup programs are often annoying and they sometimes have a big impact on startup.
+
+>11.4.1.5 How would you create these folders C:\Users\ITEUser\a\b\c if your current directory is C:\Users\ITEUser?: C:\Users\ITEUser> md a\b\c
+
+> What command did you use? C:\Users\ITEUser> cls
+
+> What is the last command that you have used? Press Esc on the keyboard to exit the dialog box. command cls to clear the screen.
+
+> What is the last command?  command cls to clear the screen.
+
+> 11.4.2.7 What is the current directory?: C:\Users\Matth
+
+> Which folder are you in now? C:\Users\Matth\ITEfolder3
+
+> What command or commands did you use to create the nested folders? C:\Users\Matth\\ITEfolder3\ITEfolder4> md ITEfolder5
+
+> After issuing the cd .. command, what is your directory now? C:\Users\Matth\ITEfolder3\ITEFolder4
+
+> What would be the current directory if you issue this command at C:\Users\ITEfolder4?: C:\Users\Matth\ITEFolder3
+
+> What single command would you use to delete all the files with doc2 in the filename? Use the command to remove the files with doc2 in the filename. : C:\Users\Matth\ITEfolder1> del doc2*
+
+> What command would you use to delete all the files in the directory? Use the command to remove the files.: C:\Users\Matth\ITEfolder1> del *.*
+
+> What option allows you to copy all the files and directories, including the empty directories? The option is /E.
+
+> What are the advantages of using CLI vs. GUI?: GUI has a better and more modern interface
+
+> 11.4.3.2 What is the option to fix errors on the drive?: /F
+
+> What is the option to force the volume to dismount first if necessary?: /X
+
+> What is the option to locate bad sectors and recover readable information?: /R
+
+> What happened? Explain.: Access was denied because you do not have sufficient privileges.: 
+
+> What is the file system of the drive? FAT, FAT32, and NTFS
+
+> Enter list partition to list all the partitions on the disk. How partitions are on the disk?
+
+> What option is used to determine the maximum number of bytes that the volume can be shrink by?: QUERYMAX
+
+> What is the maximum number of reclaimable bytes?: 65 GB
+
+> 11.4.4.2 What command would you use to display the results of tasklist one page at a time?: tasklist | more.
+
+> What is the option to list the modules that are associated with a task? /M
+
+> What command would you use if you want to find all the tasks that use the module oleaut32.dll? List a few tasks that uses oleaut32.dll. tasklist /M oleaut32.dll. Wildcard *
+
+> What command would you use to find out all the tasks that are associated with your username? tasklist /fi “username eq matth“
+
+> What command would you use to find out all the processes that have been running for more than 1 hour and 40 minutes? tasklist /FI “cputime gt 01:40:00″.
+
+> What command would you use if you wanted to terminate all process owned by a particular user? “taskkill /FI “username eq Matth”.
+
+> What option would you use if you only wanted to scan the integrity of all the protected system files?: /verifyonly
+
+> What would you add to the command so you can view the output one page at a time? dism /online /get-drivers /all /format:table | more
+
+> Enter the command to log off your computer. Record the command below C:\Windows\system32> shutdown /l
+
+> Record the command below. What warning message did you see? C:\Windows\system32> shutdown /s /t 30. Windows will shut down in 2 minutes.
+
+> What command would you use to abort the shutdown? C:\Windows\system32> shutdown /a
+
+> 11.4.5.3 When does the password expire? 5 months
+
+> Network Resource: Username: Password:
+
+> What is the local drive letter assigned to the connected resource? Y
+
+
+11.5.2.4 Lab - Share Resources
+                                                     ég er ekki með vinnufélaga
+11.5.6.2 Lab - Windows Remote Desktop and Assistance
+
+
+
+
+
+
+
+
+
 
 
 
