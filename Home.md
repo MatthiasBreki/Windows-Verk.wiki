@@ -70,6 +70,65 @@ after the volume was converted to NTFS?: security
 
 > What can you do in the Notification & actions Settings window?: select which app can send you notifications turning notifications off
 
+> 11.2.1.5: In the Control Panel, click the View by: drop-down box.Question: What are the viewing options?: category, small large icons
+
+> Name a few of the Control Panel categories.: System and Security, Network and Internet, Hardware and Sound, Programs, User Accounts, Appearance and Personalization, Clock and Region, and Ease of Access.
+
+> Which subcategory would help you troubleshoot common problems?: Security and Maintenance > troubleshoot common computer problems
+
+>Which subcategory allow a program through Windows Firewall? :Windows Defender Firewall > Allow an app or feature through Windows Defender Firewall 
+
+> Which subcategory allows you to view the basic network information and set up connections?> Network and Sharing Center
+
+> Which subcategory allows you to choose what happens when you insert a media or device?:AutoPlay
+
+> Which subcategory allows you to add a printer?:Devices and Printers > Add a printer
+
+> Which subcategory would you use to have a specific file type always open in a specified program?:Default Programs > set your default programs or Default Programs > Associate a file type or protocol with a program.
+
+> Which subcategory would you use to uninstall a program?: Programs and Features > uninstall a program
+
+> Which subcategory would you use to install the Windows telnet client?: Programs and Features > Turn Windows features on or off
+
+> Which subcategory would you use change the account type from administrator to standard?: User Accounts > Change your account type
+
+> Which subcategory would you use to view, edit, or remove the web and Windows credentials?:Credential Manager
+
+> Which subcategory would you use to customize the Taskbar?: Taskbar and Navigation,
+
+> Which subcategory would you use to show hidden files and folders?: Show hidden files and folders > In the View tab, click Show hidden files, folders, or drives
+
+> Which subcategory would you use to show extensions for known file types?:Files and Folders > In the View tab, uncheck Hide extensions for known file types
+
+> Which subcategory would you use to change the time zone?:Date and Time > Change the time zone
+
+> Which subcategory would you use to change date format?: region
+
+> Which subcategory would you use to synchronize the time on a computer with a specific web server on the Internet?: Date and Time > Internet Time > select Change settings
+
+> Which subcategory would you use to configure the computer to read aloud any text on the screen?:Ease of Access Center > Make the computer easier to use > check Turn on Narrator
+
+> Which subcategory would you use to improve the computer’s ability to understand your voice and improve the dictation accuracy?:Speech Recognition > Train your computer to better understand you
+
+> 11.2.2.3 What can a user do with a limited account?:The user can use most software and change some system settings.
+
+> What limitations does this type of an account have?:The user cannot change system settings that affect other users or the security of the computer.
+
+> What information is listed for the new account?:The account name and that the account is a standard user account.
+
+> What is the advantage of having most users work within a Standard user account?:A standard user account can prevent users from altering files and settings that may affect the computer as a whole or other users.
+
+> For this lab, select Delete Files. What are the other options? When would you choose the other options?:save a deleted user’s desktop and some of the folders in a new folder on your Desktop.
+
+> Why is it important to protect all accounts with strong passwords?: so you dont get your information stolen weak passwords can be guessed
+
+> Why would you create a user with Standard privileges?:so that user cannot ruin or put your information to risk
+
+> In what type of situation would an IT administrator delete a user account and choose to keep the files of that user account instead of deleting them?: if someone is getting fired but the company still need the files he had on his computer
+
+> 11.2.5.8 What is the current size of the virtual memory (paging file)?: 
+
+
 > 11.1.3.4 What happened?: it closed the app just like i expected
 
 > What options are available?: expand, end task, provide feedback, resource values.
